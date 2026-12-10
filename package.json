@@ -1,0 +1,12 @@
+{
+  "name": "noticeboard-school-notices",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Make school notices easier for students to understand.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
