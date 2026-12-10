@@ -1,0 +1,21 @@
+modules:
+  jira:issuePanel:
+    - key: fixloop-issue-panel
+      resource: main
+      resolver:
+        function: resolver
+      title: FixLoop
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: resolver
+      handler: src/resolver.handler
+resources:
+  - key: main
+    path: static/fixloop
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+permissions:
+  scopes:
+    - read:jira-work

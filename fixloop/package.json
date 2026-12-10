@@ -1,0 +1,19 @@
+{
+  "name": "fixloop-forge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "vercel-build": "vite build"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.0",
+    "@forge/bridge": "^7.5.0",
+    "@forge/resolver": "^2.0.2"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0"
+  }
+}

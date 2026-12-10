@@ -1,0 +1,7 @@
+{
+  "buildCommand": "npm run vercel-build",
+  "outputDirectory": "static/fixloop",
+  "functions": {
+    "api/triage.js": { "maxDuration": 15 }
+  }
+}
